@@ -1,0 +1,3 @@
+Add:
+    Wall Detector: Lines -> merge collinear lines -> find parallel pairs -> detect wall thickness -> create Wall object
+    BIM: Geometry -> IfcWall -> IFC file from library IfcOpenShell

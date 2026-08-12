@@ -1,0 +1,13 @@
+Python:
+    Resources: Python Crash Course
+
+Компьютерная геометрия:
+    Cartesian coordinates, vector math, transformations
+
+    Resources: Computational Geometry: Algorithms and Applications
+
+CAD:
+    DXF, AutoCAD: entities, layers, blocks, coordinates
+
+BIM:
+    buildingSMART International: IFC IfcWall, IfcSpace, IfcBuilding
